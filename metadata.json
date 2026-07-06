@@ -1,0 +1,6 @@
+{
+  "name": "BloodBD",
+  "description": "Premium Bangladesh Blood Donor Network. Emergency SOS, donor search, active requests, health tips, and AI donor matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
